@@ -25,4 +25,3 @@ for row in sheet.iter_rows(min_row=2,values_only=False):
         row[0].value="fail"
 workbook.save("python_openpyxl.xlsx")
 print("result added successfully")
-print(max(["B1"]))
