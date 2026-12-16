@@ -13,6 +13,6 @@ sheet3["E3"]="=AVERAGE(B3:C3)"
 sheet3["A6"]="=COUNTA(A2:A3)"
 sheet3["F1"]="result"
 sheet3["F2"]="=IF D2>50 pass else fail"
-sheet3["F3"]="==if D3>50 pass else fail"
+sheet3["F3"]="==IF D3>50 pass else fail"
 
 workbook.save("python_openpyxl.xlsx")
